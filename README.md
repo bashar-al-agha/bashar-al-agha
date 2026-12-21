@@ -49,13 +49,13 @@ Alongside the research I build software: tools that make rigorous quantitative a
   </a>
 </p>
 
-[Arwad at Langwi](https://langwi.com/arwad) &middot; [Design](https://github.com/bashar-al-agha/arwad/blob/main/docs/ARCHITECTURE.md) &middot; [Roadmap](https://github.com/bashar-al-agha/arwad/blob/main/docs/ROADMAP.md) &middot; [Benchmark report](https://github.com/bashar-al-agha/arwad/blob/main/bench/phase1/REPORT.md) &middot; MIT licence
+[arwad.dev](https://arwad.dev) &middot; [Design](https://github.com/bashar-al-agha/arwad/blob/main/docs/ARCHITECTURE.md) &middot; [Roadmap](https://github.com/bashar-al-agha/arwad/blob/main/docs/ROADMAP.md) &middot; [Benchmark report](https://github.com/bashar-al-agha/arwad/blob/main/bench/phase1/REPORT.md) &middot; Apache License 2.0
 
 ## Ecosystem
 
 | Platform | Role |
 |---|---|
-| [**Langwi**](https://langwi.com) | The compiler and open-source lab: home of [Arwad](https://langwi.com/arwad), its benchmark reports and my open-source developer projects |
+| [**arwad.dev**](https://arwad.dev) | Arwad's website: documentation, step-by-step guides for researchers, verified benchmark results and the roadmap |
 | [**Palmyra Academic Press**](https://palmyrapub.org) | Academic publisher: journals, monographs and the methods papers behind my software |
 | [**PalmyraDoor**](https://palmyradoor.tech) | Research portal in development: point-and-click statistical engines (PLS-SEM, DEA, panel models) running in the browser on Arwad |
 
